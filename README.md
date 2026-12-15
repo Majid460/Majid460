@@ -28,7 +28,7 @@ I build AI that is **fast, private and hard to fool**: language models that run 
 
 - 🎓 **MSc Cloud Computing** (NCI Dublin): deep-RL agent for proactive pod migration on Amazon EKS. A paper is in preparation.
 - 🛡️ **AI security:** prompt-injection detection with LoRA fine-tuning. Detectors look great in-distribution, then flag ~89% of harmless prompts on unseen data. Finding *that* is the fun part.
-- 📱 **2.5 years shipping Android**, including penetration-tested security apps and a 500K+ download app.
+- 📱 **3+ years shipping Android**, including penetration-tested security apps and a 500K+ download app.
 - ✍️ **Seven articles, 8K+ readers**, on Compose, AI agents and LLM engineering.
 
 </td>
@@ -62,7 +62,7 @@ off-screen:
 
 <!-- ═══════════════════════ FEATURED RESEARCH ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20Research%20%26%20AI%20Security&fontSize=22&fontColor=22D3EE&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-Research%20%26%20AI%20Security-0a0a1a?style=for-the-badge&labelColor=22D3EE)
 
 ### 🛡️ [Prompt-Injection Detection with LoRA](https://github.com/Majid460/prompt-injection-lora)
 > `PyTorch` · `LoRA (from scratch)` · `Transformers` · `pandas` · `5-seed evaluation`
@@ -125,7 +125,7 @@ Reported in the thesis evaluation: **−67.8 % response time**, **−90 % migrat
 
 <!-- ═══════════════════════ ON-DEVICE AI ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20On-Device%20AI%20%26%20Agents&fontSize=22&fontColor=A78BFA&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-On--Device%20AI%20%26%20Agents-0a0a1a?style=for-the-badge&labelColor=A78BFA)
 
 ### 🧠 [Memo: Offline-Resilient LLM Caching Layer](https://github.com/Majid460/memo-cache-android)
 > `Kotlin` · `LiteRT-LM` · `Gemma` · `Room` · `JitPack`
@@ -174,7 +174,7 @@ An encrypted file vault with a CLI and a terminal UI. Confidential files sit beh
 
 <!-- ═══════════════════════ BUILDING ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20Systems%2C%20Mobile%20%26%20Products&fontSize=22&fontColor=34D399&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-Systems%2C%20Mobile%20%26%20Products-0a0a1a?style=for-the-badge&labelColor=34D399)
 
 <table>
 <tr>
@@ -247,7 +247,7 @@ Create, own and share digital identity profiles, with QR and deep-link sharing. 
 
 <!-- ═══════════════════════ STACK ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20Toolbox&fontSize=22&fontColor=22D3EE&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-Toolbox-0a0a1a?style=for-the-badge&labelColor=22D3EE)
 
 <div align="center">
 
@@ -295,7 +295,7 @@ Create, own and share digital identity profiles, with QR and deep-link sharing. 
 
 <!-- ═══════════════════════ WRITING ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20Writing&fontSize=22&fontColor=A78BFA&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-Writing-0a0a1a?style=for-the-badge&labelColor=A78BFA)
 
 | | Article | Where |
 |:---:|---|---|
@@ -313,7 +313,7 @@ Create, own and share digital identity profiles, with QR and deep-link sharing. 
 
 <!-- ═══════════════════════ STATS ═══════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b24,100:2a0a3d&height=46&section=header&text=%E2%97%86%20%20GitHub%20Pulse&fontSize=22&fontColor=22D3EE&fontAlign=50&fontAlignY=55" />
+## ![](https://img.shields.io/badge/%E2%97%86-GitHub%20Pulse-0a0a1a?style=for-the-badge&labelColor=22D3EE)
 
 <div align="center">
 <img src="https://github-readme-stats-tau-livid-27.vercel.app/api?username=Majid460&show_icons=true&theme=tokyonight&border_color=22D3EE&bg_color=030712&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF&count_private=true&include_all_commits=true&rank_icon=github&border_radius=12" width="49%" />
